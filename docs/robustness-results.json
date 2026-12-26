@@ -1,0 +1,100 @@
+{
+ "results": [
+  {
+   "name": "gamepad (simulated): analog steer and throttle with dead zone",
+   "ok": true,
+   "detail": "steer -0.43 throttle 0.8"
+  },
+  {
+   "name": "gamepad (simulated): start button pauses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rear view held",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hidden tab pauses the race",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "low tier renders with fewer draw calls",
+   "ok": true,
+   "detail": "{\"calls\":292,\"triangles\":590984,\"textures\":42,\"geometries\":226,\"programs\":78}"
+  },
+  {
+   "name": "WebGL context loss pauses and recovers",
+   "ok": true,
+   "detail": "{\"lost\":false,\"calls\":293}"
+  },
+  {
+   "name": "diagnostics overlay toggles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "six more full races: no heap growth beyond 15 MB",
+   "ok": true,
+   "detail": "13.9 -> 14.1 MB"
+  },
+  {
+   "name": "six more full races: stable scene graph, GPU geometries and textures (all uploaded)",
+   "ok": true,
+   "detail": "objects 799->799, scene geometries 274->274, uploaded 276->276, textures 41->41"
+  },
+  {
+   "name": "no page errors",
+   "ok": true,
+   "detail": "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context | warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context | warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context"
+  }
+ ],
+ "perf": {
+  "physicsMsPerFrameAt60": 0.24599999999937913,
+  "logicMsPerFrameAt60": 0.33666666666666667,
+  "tiers": {
+   "low": {
+    "calls": 379,
+    "triangles": 579916,
+    "textures": 41,
+    "geometries": 276,
+    "programs": 30,
+    "softwareFrameMsMedian": 1826
+   },
+   "medium": {
+    "calls": 480,
+    "triangles": 730394,
+    "textures": 46,
+    "geometries": 276,
+    "programs": 51,
+    "softwareFrameMsMedian": 3450
+   },
+   "high": {
+    "calls": 477,
+    "triangles": 724542,
+    "textures": 47,
+    "geometries": 276,
+    "programs": 52,
+    "softwareFrameMsMedian": 5499
+   },
+   "ultra": {
+    "calls": 469,
+    "triangles": 722806,
+    "textures": 47,
+    "geometries": 276,
+    "programs": 52,
+    "softwareFrameMsMedian": 5617
+   }
+  }
+ },
+ "warnings": [
+  "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context",
+  "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context",
+  "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context",
+  "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context",
+  "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context",
+  "warning: WebGL: INVALID_OPERATION: delete: object does not belong to this context"
+ ]
+}

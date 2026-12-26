@@ -1,0 +1,10 @@
+import { serve, open, boot } from "./browser.mjs";
+const server = await serve();
+const { browser, page, errors } = await open();
+let t = Date.now();
+console.log("state", await boot(page), "load ms", Date.now() - t);
+console.log("frame ms", await page.evaluate(() => { const g = window.__dune; g.applySettings({ quality: "high" }); g.debugFrame(); return g.debugFrame(); }));
+console.log(await page.evaluate(() => window.__dune.rendererInfo));
+await page.screenshot({ path: "/tmp/menu.png" });
+console.log(errors.slice(0, 8));
+await browser.close(); server.close();

@@ -1,0 +1,237 @@
+[
+ {
+  "name": "boot reaches main menu",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "settings: reduced motion applies",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "controls: rebinding a key",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "garage choices persisted",
+  "ok": true,
+  "detail": "livery 3 number 22"
+ },
+ {
+  "name": "start shows intro",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "intro can be skipped",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "audio context running after user gesture",
+  "ok": true,
+  "detail": "running"
+ },
+ {
+  "name": "no movement during countdown",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "keyboard throttle accelerates",
+  "ok": true,
+  "detail": "60 km/h"
+ },
+ {
+  "name": "keyboard steers left (positive yaw)",
+  "ok": true,
+  "detail": "0.87"
+ },
+ {
+  "name": "escape pauses",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "race clock frozen while paused",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "resume returns to racing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "camera cycles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reset counted with penalty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reset cannot be spammed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "quick race finishes",
+  "ok": true,
+  "detail": "finished"
+ },
+ {
+  "name": "results screen appears",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "classification lists six unique positions",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "replay starts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "replay returns to results",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "race again restarts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no duplicate audio loops after restart",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "repeated restarts do not grow the scene graph or its geometries",
+  "ok": true,
+  "detail": "objects 799->799, geometries 274->274"
+ },
+ {
+  "name": "idle player is eliminated first",
+  "ok": true,
+  "detail": "finished"
+ },
+ {
+  "name": "elimination produces a single winner",
+  "ok": true,
+  "detail": "results"
+ },
+ {
+  "name": "time trial saves ghost after first lap",
+  "ok": true,
+  "detail": "80.75s, 807 frames"
+ },
+ {
+  "name": "ghost visible and delta shown on lap 2",
+  "ok": true,
+  "detail": "delta -3.6244413444532224"
+ },
+ {
+  "name": "free drive: immediate control, no timer HUD, one car",
+  "ok": true,
+  "detail": "106 km/h"
+ },
+ {
+  "name": "no console errors on desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "offline reload reaches menu with saved preferences",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "offline race completes",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "844x390 main menu buttons fit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "844x390 multitouch steer + gas + nitro together",
+  "ok": true,
+  "detail": "{\"steer\":0.8333333333333334,\"throttle\":1,\"brake\":0,\"handbrake\":false,\"nitro\":true}"
+ },
+ {
+  "name": "844x390 controls release cleanly",
+  "ok": true,
+  "detail": "{\"steer\":0,\"throttle\":0,\"brake\":0,\"handbrake\":false,\"nitro\":false}"
+ },
+ {
+  "name": "portrait pauses and prompts to rotate",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "844x390 no page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "800x360 main menu buttons fit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "800x360 multitouch steer + gas + nitro together",
+  "ok": true,
+  "detail": "{\"steer\":0.8333333333333334,\"throttle\":1,\"brake\":0,\"handbrake\":false,\"nitro\":true}"
+ },
+ {
+  "name": "800x360 controls release cleanly",
+  "ok": true,
+  "detail": "{\"steer\":0,\"throttle\":0,\"brake\":0,\"handbrake\":false,\"nitro\":false}"
+ },
+ {
+  "name": "800x360 no page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "915x412 main menu buttons fit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "915x412 multitouch steer + gas + nitro together",
+  "ok": true,
+  "detail": "{\"steer\":0.8333333333333334,\"throttle\":1,\"brake\":0,\"handbrake\":false,\"nitro\":true}"
+ },
+ {
+  "name": "915x412 controls release cleanly",
+  "ok": true,
+  "detail": "{\"steer\":0,\"throttle\":0,\"brake\":0,\"handbrake\":false,\"nitro\":false}"
+ },
+ {
+  "name": "915x412 no page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "1920x1080 ultra renders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "1366x768 ultra renders",
+  "ok": true,
+  "detail": ""
+ }
+]
